@@ -1,6 +1,6 @@
 USE ShopDB; 
 
-DELIMETER //
+DELIMITER //
 CREATE PROCEDURE get_warehouse_product_inventory(
     ID INT
 )
@@ -12,4 +12,4 @@ BEGIN
         JOIN Products ON ProductInventory.ProductID = Products.ID
         WHERE ProductInventory.WarehouseID = ID;
 END //
-DELIMETER ;
+DELIMITER ;
